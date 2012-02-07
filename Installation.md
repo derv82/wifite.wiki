@@ -1,10 +1,10 @@
 Guide for installing Wifite's required programs in Ubuntu 11.10 (and 10.10)
 
-Wifite requires the aircrack-ng suite, but other programs can enhance your experience.
+Wifite absolutely requires the **aircrack-ng** suite. However, these other programs can enhance your experience.
 
-Reaver is useful for attacking WPS-enabled networks.
+**Reaver** is required for attacking WPS-enabled networks.
 
-Pyrit and Cowpatty are only useful as extra checks for validating WPA handshakes.  They are non-essential.
+**Pyrit** and **Cowpatty** are only useful as extra checks for validating WPA handshakes.  They are non-essential.
 
 
 AIRCRACK-NG 1.1
@@ -66,7 +66,7 @@ or, if that doesn't work, download from http://code.google.com/p/pyrit/
 COWPATTY 4.6
 ------------
 
-CowPatty is a WPA PSK cracker.
+Cowpatty is a WPA PSK cracker.
 
 `sudo apt-get install libssl-dev`
 
