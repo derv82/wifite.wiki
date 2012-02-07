@@ -60,7 +60,25 @@ Pyrit is a GPU-based WPA PSK cracker.
 
 `sudo apt-get install pyrit`
 
-or, if that doesn't work, download from http://code.google.com/p/pyrit/
+or, if that doesn't work, the program is available at http://code.google.com/p/pyrit/.
+
+Pyrit requires python-dev, libssl-dev and scapy:
+
+`sudo apt-get install libssl-dev scapy python-dev`
+
+Download/extract/build:
+
+`wget http://pyrit.googlecode.com/files/pyrit-0.4.0.tar.gz`
+
+`tar zxvf pyrit-0.4.0.tar.gz`
+
+`cd pyrit-0.4.0`
+
+`python setup.py build`
+
+And if there are no errors from the build:
+
+`python setup.py install`
 
 
 COWPATTY 4.6
