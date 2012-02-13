@@ -37,7 +37,7 @@ Reaver 1.4 is on the Backtrack 5 repositories, and can be installed using:
 
 `sudo apt-get install reaver`
 
-If this option is unavailable, you can install reaver from source using these commands:
+If this option is unavailable, you can install reaver from source via [the project homepage](http://code.google.com/p/reaver-wps/), or using these commands:
 
 `wget http://reaver-wps.googlecode.com/files/reaver-1.4.tar.gz`  
 `tar zxvf reaver-1.4.tar.gz`  
