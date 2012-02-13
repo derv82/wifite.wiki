@@ -11,9 +11,21 @@ aircrack-ng 1.1
 ---------------
 Aircrack-ng is a suite of tools designed to attack and exploit wireless networks. This suite has everything required to audit, attack, and crack WEP- and WPA-enabled access points.
 
+You can install aircrack-ng using apt-get on Backtrack, Ubuntu, and BlackBuntu repositories.
+
 `sudo apt-get install aircrack-ng`
 
-(add universe/multiverse in sources.lst if needed: http://www.ubuntux.org/how-to-add-universe-and-multiverse-repository)
+Add universe/multiverse in sources.lst if needed. ([how to add universe and multiverse](http://www.ubuntux.org/how-to-add-universe-and-multiverse-repository))
+
+If you want to download and install from source:
+
+`wget http://download.aircrack-ng.org/aircrack-ng-1.1.tar.gz`  
+`tar -zxvf aircrack-ng-1.1.tar.gz`  
+`cd aircrack-ng-1.1`  
+`make`  
+`sudo make install`  
+
+Many attacks require wireless drivers that have been patched to allow packet injection.  On top of this, not all wireless devices are compatible with aircrack-ng.  You can see the [install_drivers](http://www.aircrack-ng.org/doku.php?id=install_drivers) page on aircrack-ng's site for more information.
 
 
 reaver 1.4 & wash/walsh
@@ -22,7 +34,7 @@ Reaver is a tool which attacks WPS (Wifi-Protected Setup) networks. "Wash" or "W
 
 Reaver 1.4 is on the Backtrack 5 repositories, and can be installed using:
 
-`apt-get install reaver`
+`sudo apt-get install reaver`
 
 If this option is unavailable, you can install reaver from source using these commands:
 
@@ -49,7 +61,7 @@ If you didn't get any errors:
 tshark 1.6.2
 ------------
 
-TShark is a text-based packet analyzer that comes bundled with Wireshark.
+TShark is a text-based packet analyzer that comes bundled with [Wireshark](http://www.wireshark.org/).
 
 `sudo apt-get install tshark`
 
@@ -59,22 +71,24 @@ pyrit 0.4
 
 Pyrit is a GPU-based WPA PSK cracker.
 
+Pyrit is available on some repositories (such as Backtrack's):
+
 `sudo apt-get install pyrit`
 
-or, if that doesn't work, the program is available at http://code.google.com/p/pyrit/.
+If that fails, you can install the project from source via [the project homepage](http://code.google.com/p/pyrit/), or using the commands below.
 
-Pyrit requires python-dev, libssl-dev and scapy:
+Pyrit requires the python-dev, libssl-dev and scapy libraries.  You can install these using:
 
 `sudo apt-get install libssl-dev scapy python-dev`
 
-Download/extract/build:
+To download/extract/build Pyrit:
 
 `wget http://pyrit.googlecode.com/files/pyrit-0.4.0.tar.gz`  
 `tar zxvf pyrit-0.4.0.tar.gz`  
 `cd pyrit-0.4.0`  
 `python setup.py build`
 
-And if there are no errors from the build:
+If there are no errors, install Pyrit using:
 
 `python setup.py install`
 
@@ -84,7 +98,18 @@ cowpatty 4.6
 
 Cowpatty is a WPA PSK cracker.
 
-`sudo apt-get install libssl-dev`  
+Cowpatty comes standard on Backtrack5 and is available on the repositories:
+
+`sudo apt-get install cowpatty`
+
+If this fails, you can install from source via [the project homepage](http://wirelessdefence.org/Contents/coWPAttyMain.htm), or using the commands below.
+
+Cowpatty requires the *libssl-dev* library:
+
+`sudo apt-get install libssl-dev`
+
+To download and install cowpatty, type:
+
 `wget http://wirelessdefence.org/Contents/Files/cowpatty-4.6.tgz`  
 `tar -xvf cowpatty-4.6.tgz`  
 `cd cowpatty-4.6`  
