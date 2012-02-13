@@ -4,12 +4,12 @@ Wifite absolutely requires the **aircrack-ng** suite. However, these other progr
 
 **Reaver** is required for attacking WPS-enabled networks.
 
-**Pyrit** and **Cowpatty** are only useful as extra checks for validating WPA handshakes.  They are non-essential.
+**Tshark**, **Pyrit** and **Cowpatty** are only useful as extra checks for validating WPA handshakes.  They are non-essential.
 
 
 aircrack-ng 1.1
 ---------------
-Aircrack-ng is a suite of tools designed to attack and exploit wireless networks. This suite has everything required to audit, attack, and crack WEP- and WPA-enabled access points.
+Aircrack-ng is a suite of tools designed to attack and exploit wireless networks. This suite has everything required to audit, attack, and crack WEP- and WPA-encrypted access points.
 
 You can install aircrack-ng using apt-get on Backtrack, Ubuntu, and BlackBuntu repositories.
 
