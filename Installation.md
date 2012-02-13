@@ -1,12 +1,12 @@
-Guide for installing Wifite's required programs in Ubuntu 11.10 (and 10.10)
+Guide for installing Wifite's required programs in Backtrack 5 R1, and Ubuntu 11/10.
 
-Wifite absolutely requires the **aircrack-ng** suite. However, these other programs can enhance your experience.
+Wifite absolutely requires the [**aircrack-ng**](#aircrack) suite. However, these other programs can enhance your experience.
 
-**Reaver** is required for attacking WPS-enabled networks.
+[**Reaver**](#reaver) is required for attacking WPS-enabled networks.
 
-**Tshark**, **Pyrit** and **Cowpatty** are only useful as extra checks for validating WPA handshakes.  They are non-essential.
+[**Tshark**](#tshark), [**Pyrit**](#pyrit) and [**Cowpatty**](#cowpatty) are only useful as extra checks for validating WPA handshakes.  They are non-essential.
 
-
+<a name="aircrack">
 aircrack-ng 1.1
 ---------------
 Aircrack-ng is a suite of tools designed to attack and exploit wireless networks. This suite has everything required to audit, attack, and crack WEP- and WPA-encrypted access points.
@@ -28,6 +28,7 @@ If you want to download and install from source:
 Many attacks require wireless drivers that have been patched to allow packet injection.  On top of this, not all wireless devices are compatible with aircrack-ng.  You can see the [install_drivers](http://www.aircrack-ng.org/doku.php?id=install_drivers) page on aircrack-ng's site for more information.
 
 
+<a name="reaver">
 reaver 1.4 & wash/walsh
 -----------------------
 Reaver is a tool which attacks WPS (Wifi-Protected Setup) networks. "Wash" or "Walsh" come with Reaver and help scan for vulnerable access points.
@@ -58,6 +59,7 @@ If you didn't get any errors:
 `sudo make install`
 
 
+<a name="tshark">
 tshark 1.6.2
 ------------
 
@@ -66,6 +68,7 @@ TShark is a text-based packet analyzer that comes bundled with [Wireshark](http:
 `sudo apt-get install tshark`
 
 
+<a name="pyrit">
 pyrit 0.4
 ---------
 
@@ -92,7 +95,7 @@ If there are no errors, install Pyrit using:
 
 `python setup.py install`
 
-
+<a name="cowpatty">
 cowpatty 4.6
 ------------
 
