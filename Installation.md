@@ -1,4 +1,4 @@
-Guide for installing Wifite's required programs in Backtrack 5 R1, and Ubuntu 11/10.
+Guide for installing Wifite's required programs in Backtrack 5 R1, Ubuntu 11/10, and Debian 6.
 
 Wifite absolutely requires the [**aircrack-ng**](#aircrack) suite. However, these other programs can enhance your experience.
 
