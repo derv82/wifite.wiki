@@ -17,7 +17,7 @@ You can install aircrack-ng using apt-get on Backtrack, Ubuntu, and BlackBuntu r
 
 Add universe/multiverse in sources.lst if needed. ([how to add universe and multiverse](http://www.ubuntux.org/how-to-add-universe-and-multiverse-repository))
 
-If you want to download and install from source:
+If this option is unavailable, you can install aircrack-ng from source via [the project homepage](http://www.aircrack-ng.org/), or using the commands below:
 
 `wget http://download.aircrack-ng.org/aircrack-ng-1.1.tar.gz`  
 `tar -zxvf aircrack-ng-1.1.tar.gz`  
@@ -31,13 +31,13 @@ Many attacks require wireless drivers that have been patched to allow packet inj
 <a name="reaver">
 reaver 1.4 & wash/walsh
 -----------------------
-Reaver is a tool which attacks WPS (Wifi-Protected Setup) networks. "Wash" or "Walsh" come with Reaver and help scan for vulnerable access points.
+Reaver is a tool which attacks WPS (Wifi-Protected Setup) networks. "Wash" (or "Walsh") is a WPS scanning tool that comes bundled with Reaver.
 
-Reaver 1.4 is on the Backtrack 5 repositories, and can be installed using:
+Reaver 1.4 is on the Backtrack 5 repositories and can be installed using:
 
 `sudo apt-get install reaver`
 
-If this option is unavailable, you can install reaver from source via [the project homepage](http://code.google.com/p/reaver-wps/), or using these commands:
+If this option is unavailable, you can install reaver 1.4 from source via [the project homepage](http://code.google.com/p/reaver-wps/), or using these commands:
 
 `wget http://reaver-wps.googlecode.com/files/reaver-1.4.tar.gz`  
 `tar zxvf reaver-1.4.tar.gz`  
@@ -78,7 +78,7 @@ Pyrit is available on some repositories (such as Backtrack's):
 
 `sudo apt-get install pyrit`
 
-If that fails, you can install the project from source via [the project homepage](http://code.google.com/p/pyrit/), or using the commands below.
+If this option is unavailable, you can install the project from source via [the project homepage](http://code.google.com/p/pyrit/), or using the commands below.
 
 Pyrit requires the python-dev, libssl-dev and scapy libraries.  You can install these using:
 
@@ -105,7 +105,7 @@ Cowpatty comes standard on Backtrack5 and is available on the repositories:
 
 `sudo apt-get install cowpatty`
 
-If this fails, you can install from source via [the project homepage](http://wirelessdefence.org/Contents/coWPAttyMain.htm), or using the commands below.
+If this option is unavailable, you can install from source via [the project homepage](http://wirelessdefence.org/Contents/coWPAttyMain.htm), or using the commands below.
 
 Cowpatty requires the *libssl-dev* library:
 
