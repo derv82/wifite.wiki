@@ -33,9 +33,10 @@ reaver 1.4 & wash/walsh
 -----------------------
 Reaver is a tool which attacks WPS (Wifi-Protected Setup) networks. "Wash" (or "Walsh") is a WPS scanning tool that comes bundled with Reaver.
 
-Reaver 1.4 is on the Backtrack 5 repositories and can be installed using:
+Reaver 1.4 is on the (updated) Backtrack 5 repositories and can be installed by using:
 
-`sudo apt-get install reaver`
+`apt-get update`  
+`apt-get install reaver`
 
 If this option is unavailable, you can install reaver 1.4 from source via [the project homepage](http://code.google.com/p/reaver-wps/), or using these commands:
 
