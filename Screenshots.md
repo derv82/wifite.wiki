@@ -6,4 +6,4 @@ WEP attack
 WPS attack (using reaver)
 -------------------------
 
-![Wifite WPS attack](http://i.imgur.com/I01Hq.png)
+![Wifite WPS attack](http://i.imgur.com/mJmTj.png)
