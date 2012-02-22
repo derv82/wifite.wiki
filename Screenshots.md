@@ -1,4 +1,3 @@
-
 WEP attack
 ----------
 ![Wifite WEP attack (successful)](http://i.imgur.com/JYv7j.png)
@@ -7,4 +6,4 @@ WEP attack
 WPS attack (using reaver)
 -------------------------
 
-![Wifite WPS attack](http://i.imgur.com/aHqzF.png)
+![Wifite WPS attack](http://i.imgur.com/I01Hq.png)
