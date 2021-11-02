@@ -1,1 +1,2 @@
-Welcome to the wifite wiki!
+
+ how to do it,who can teach me
